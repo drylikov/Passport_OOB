@@ -1,0 +1,46 @@
+
+{
+  "name": "Passport_OOB",
+  "version": "0.1.0",
+  "description": "Out-of-band authentication strategy for Passport.",
+  "keywords": [
+    "passport",
+    "oob",
+    "mfa",
+    "auth",
+    "authn",
+    "authentication"
+  ],
+  "author": {
+    "name": "Denis Rylikov",
+    "email": "denis.rylikov@protonmail.com",
+    "url": ""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/drylikov/Passport_OOB.git"
+  },
+  "bugs": {
+    "url": "http://github.com/drylikov/Passport_OOB/issues"
+  },
+  "license": "MIT",
+  "licenses": [
+    {
+      "type": "MIT",
+      "url": "http://opensource.org/licenses/MIT"
+    }
+  ],
+  "main": "./lib",
+  "dependencies": {
+    "passport-strategy": "1.x.x"
+  },
+  "devDependencies": {
+    "chai": "^3.0.0",
+    "chai-passport-strategy": "3.x.x",
+    "make-node": "^0.3.0",
+    "mocha": "^2.0.0"
+  },
+  "scripts": {
+    "test": "node_modules/.bin/mocha test/*.test.js"
+  }
+}
